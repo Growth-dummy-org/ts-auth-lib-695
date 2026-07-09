@@ -1,0 +1,14 @@
+{
+  "name": "ts-auth-lib-695",
+  "version": "0.1.5",
+  "description": "TypeScript auth utility library",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "private": true,
+  "scripts": {
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.3"
+  }
+}
